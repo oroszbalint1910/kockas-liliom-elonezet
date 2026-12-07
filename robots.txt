@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oroszbalint1910.github.io/kockas-liliom-elonezet/sitemap.xml
